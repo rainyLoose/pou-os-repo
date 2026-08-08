@@ -1,0 +1,11 @@
+Package: pou-os
+Version: 1.0.0
+Architecture: all
+Maintainer: Liam <rainy@termux.local>
+Depends: dialog, toilet, figlet, python, termux-api
+Section: utils
+Priority: optional
+Description: Suite de herramientas interactivas Pou OS para Termux.
+Filename: ./pou-os_1.0.0_all.deb
+Size: 4248
+
